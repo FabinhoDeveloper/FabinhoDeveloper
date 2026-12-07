@@ -45,8 +45,8 @@ Gosto de entender os problemas antes de propor soluções e tenho interesse espe
 ## Estatísticas do GitHub
 
 <p align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&theme=transparent&hide_border=true&include_all_commits=true"/>
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&theme=transparent&hide_border=true"/>
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=FabinhoDeveloper&show_icons=true&theme=transparent&hide_border=true&include_all_commits=true"/>
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FabinhoDeveloper&layout=compact&theme=transparent&hide_border=true"/>
 </p>
 
 ## Contato
