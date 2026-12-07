@@ -1,75 +1,54 @@
-# 👋 Olá! Eu sou o Fábio Santos  
-**Desenvolvedor Full Stack Júnior | Node.js | TypeScript | React | React Native**
+# Olá! Eu sou o Fabio
 
-🎯 Estou em busca de oportunidades como desenvolvedor de software júnior.
+Desenvolvedor de Software e profissional de TI, atualmente cursando o último semestre de **Sistemas de Informação**.
 
----
+Atuo na área de Tecnologia da Informação da Prefeitura Municipal de Queluz, onde trabalho com desenvolvimento de sistemas, análise de requisitos, manutenção de aplicações e infraestrutura.
 
-## 💻 Sobre Mim
+Tenho experiência principalmente com desenvolvimento Backend utilizando Node.js e TypeScript, além de atuar no desenvolvimento Frontend com React e aplicações mobile com React Native.
 
-Sou apaixonado por resolver problemas através de código e criar aplicações que tenham impacto real. Tenho experiência prática em desenvolvimento de sistemas completos com autenticação, CRUD, banco de dados e interface com o usuário. Também tenho experiência em desenvolvimento mobile com React Native e estudo constantemente novas tecnologias para expandir minhas habilidades.
+Gosto de entender os problemas antes de propor soluções e tenho interesse especial em arquitetura de software, engenharia de software e construção de aplicações escaláveis.
 
----
+## Tecnologias e Ferramentas
 
-## 🛠️ Tech Stack
+**Linguagens e Frameworks**
 
-### 🔹 Linguagens
-- `JavaScript & TypeScript`
+![JavaScript](https://img.shields.io/badge/JavaScript-000?style=flat-square&logo=javascript)
+![TypeScript](https://img.shields.io/badge/TypeScript-000?style=flat-square&logo=typescript)
+![Node.js](https://img.shields.io/badge/Node.js-000?style=flat-square&logo=node.js)
+![React](https://img.shields.io/badge/React-000?style=flat-square&logo=react)
+![React Native](https://img.shields.io/badge/React_Native-000?style=flat-square&logo=react)
+![Python](https://img.shields.io/badge/Python-000?style=flat-square&logo=python)
 
-### 🔹 Backend
-- `Node.js` • `Express` • `Prisma ORM` • `APIs REST`
+**Banco de Dados**
 
-### 🔹 Frontend & Mobile
-- `React + Vite` • `HTML` • `CSS` • `Bootstrap` • `React Native` • `TailwindCSS`
+![MySQL](https://img.shields.io/badge/MySQL-000?style=flat-square&logo=mysql)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-000?style=flat-square&logo=postgresql)
+![Prisma](https://img.shields.io/badge/Prisma-000?style=flat-square&logo=prisma)
 
-### 🔹 Ferramentas & Outros
-- `Git / GitHub` • `GitHub Actions` • `Docker` • `MySQL` • `Postgres` • `AWS` • `Vercel` 
+**Infraestrutura e DevOps**
 
----
+![Linux](https://img.shields.io/badge/Linux-000?style=flat-square&logo=linux)
+![Docker](https://img.shields.io/badge/Docker-000?style=flat-square&logo=docker)
+![AWS](https://img.shields.io/badge/AWS-000?style=flat-square&logo=amazonaws)
+![Nginx](https://img.shields.io/badge/Nginx-000?style=flat-square&logo=nginx)
+![Git](https://img.shields.io/badge/Git-000?style=flat-square&logo=git)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-000?style=flat-square&logo=githubactions)
 
-## 🚀 Projetos em Destaque
+## Experiência e Projetos
 
-### 📌 **Q-Fácil**
-Aplicativo desenvolvido para servir ao município de Queluz-SP, com serviços, autenticação, multi-tentant, notificações e envio de e-mails.
+- **Desenvolvimento Web:** desenvolvimento, manutenção e evolução do novo site institucional da Prefeitura Municipal de Queluz, utilizando React.
+- **Desenvolvimento Mobile:** criação do Q-Fácil, aplicativo oficial da Prefeitura de Queluz, utilizando React Native e Expo.
+- **Desenvolvimento Backend:** criação e manutenção de APIs REST, integrações e serviços utilizando Node.js, TypeScript e bancos de dados relacionais.
+- **Inteligência Artificial:** desenvolvimento de soluções baseadas em LLMs, RAG e integração com serviços de inteligência artificial.
+- **Infraestrutura:** administração de servidores Linux, configuração de ambientes de produção, hospedagem, Nginx, SSL e pipelines de CI/CD.
 
-🔗 *Link dos repositório: * https://github.com/FabinhoDevloper/Q-Facil 
+## Estatísticas do GitHub
 
-📌 Tech: React Native + Axios + AWS SDK
+<p align="center">
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&theme=transparent&hide_border=true&include_all_commits=true"/>
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&theme=transparent&hide_border=true"/>
+</p>
 
----
+## Contato
 
-### 📌 **Site - Érika Especialista**
-Projeto web multi-tenant desenvolvido para uma cliente que atua com licitações e administração pública.
-
-🔗 https://github.com/FabinhoDeveloper/erikaespecialista.com
-📌 Tech: React + Vite
-
----
-
-### 📌 **LicitAI**
-Projeto web voltado para uso interno da prefeitura, para criação de documentos relacionados ao processo licitatório, com ajuda da IA.
-
-🔗 https://github.com/FabinhoDeveloper/LicitAI
-📌 Tech: Python + FastAPI + RAG
-
-
-## 📫 Como me encontrar
-
-- 💼 LinkedIn: https://www.linkedin.com/in/f%C3%A1bio-teixeira-dos-santos-269130259
-- 📧 Email: fabioezequiel555@gmail.com
----
-
-## 🎯 Sempre aprendendo…
-Atualmente estudando:  
-✔️ React + Vite
-✔️ Python + FastAPI
-✔️ Conceitos avançados de bancos de dados
-✔️ Certificação AWS Cloud Practioner
-✔️ Docker e deploy de aplicações  
-✔️ Melhores práticas de APIs e código
-
----
-
-## 🤝 Vamos construir algo juntos?
-
-Se você está procurando um desenvolvedor dedicado, curioso e pronto para aprender, vamos conversar! 🚀
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-000?style=flat-square&logo=linkedin)]https://www.linkedin.com/in/f%C3%A1bio-ezequiel-teixeira-dos-santos-269130259/
